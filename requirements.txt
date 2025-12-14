@@ -1,0 +1,6 @@
+pytest==8.4.2
+playwright==1.57.0
+pytest-playwright==0.7.1
+
+# used by the test for Lever API validation
+requests==2.32.5
